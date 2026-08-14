@@ -15,5 +15,5 @@ LICENSE
 
 **/venv/
 **/env/
-
+*.parquet
 Raw data/**
